@@ -12,11 +12,9 @@ and
 
 and in irb, execute the following commands:
 
-> irb(main):001> require "ErisRubyBackend"
->=> true
->irb(main):002> s = ErisRubyBackend.new_server(8899)
->=>
->#<ErisRubyBackend::Server:0x00000225b24490b0
+>require "ErisRubyBackend"
+
+>s = ErisRubyBackend.new_server(8899)
 
 then, to close the server run
 
