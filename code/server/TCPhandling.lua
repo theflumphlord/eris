@@ -6,7 +6,7 @@ function S_init()
 	if not Ssock then error(err)end
 end
 
-delimiter="ˆ"
+delimiter="|"
 Sbuffers = {}
 cmdbufferS = {}
 
