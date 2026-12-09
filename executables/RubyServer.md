@@ -1,4 +1,4 @@
-#the server built in ruby is a publicly available gem
+# the server built in ruby is a publicly available gem
 
 go to [here](https://github.com/theflumphlord/ErisRubyBackend) for the public repo of the gem
 
